@@ -1,0 +1,11 @@
+[project]
+name = "history-shorts"
+version = "0.2.0"
+description = "Cited 60-second vertical history videos from a small library of books (hybrid RAG + TTS + MoviePy)."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+markers = ["slow: renders a real (tiny) video with ffmpeg"]
+addopts = "-q"

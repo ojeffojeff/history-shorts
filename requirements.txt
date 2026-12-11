@@ -1,0 +1,12 @@
+# Runtime
+openai==3.66.0
+python-dotenv==1.2.4
+numpy==2.5.5
+pypdf==7.3.1
+rank-bm25==0.2.2
+moviepy==2.2.1
+pillow==11.3.0
+
+# Tests
+pytest==9.2.0
+truststore==0.10.5

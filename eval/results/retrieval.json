@@ -1,0 +1,1383 @@
+{
+  "date": "2026-12-11",
+  "k": 5,
+  "embedding_model": "gemini-embedding-001",
+  "results": {
+    "BM25 only": {
+      "recall@1": 0.8,
+      "recall@5": 0.9333333333333333,
+      "mrr": 0.8583333333333333,
+      "hits": 28,
+      "n": 30,
+      "by_book": {
+        "ncert-our-pasts-1": 1.0,
+        "vanloon-story-of-mankind": 0.8888888888888888,
+        "wells-short-history": 0.8571428571428571
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:11",
+            "ncert-our-pasts-1:51",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:0"
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:20",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:17",
+            "vanloon-story-of-mankind:317"
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:18",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:19"
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:27",
+            "ncert-our-pasts-1:28",
+            "ncert-our-pasts-1:25",
+            "ncert-our-pasts-1:12"
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:33",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:38",
+            "vanloon-story-of-mankind:38"
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:38",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:23",
+            "wells-short-history:125"
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:37",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:36",
+            "ncert-our-pasts-1:35",
+            "wells-short-history:102"
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:47",
+            "ncert-our-pasts-1:46",
+            "ncert-our-pasts-1:43",
+            "vanloon-story-of-mankind:242"
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:44",
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:59",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:57"
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:58",
+            "ncert-our-pasts-1:64",
+            "ncert-our-pasts-1:59",
+            "ncert-our-pasts-1:60",
+            "ncert-our-pasts-1:65"
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:65",
+            "ncert-our-pasts-1:31",
+            "ncert-our-pasts-1:58",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:67"
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:71",
+            "vanloon-story-of-mankind:185",
+            "vanloon-story-of-mankind:216",
+            "vanloon-story-of-mankind:308",
+            "wells-short-history:0"
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:68",
+            "ncert-our-pasts-1:71",
+            "wells-short-history:90",
+            "ncert-our-pasts-1:72",
+            "ncert-our-pasts-1:2"
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:41",
+            "ncert-our-pasts-1:1",
+            "ncert-our-pasts-1:63",
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:52"
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "top": [
+            "wells-short-history:117",
+            "ncert-our-pasts-1:45",
+            "wells-short-history:118",
+            "ncert-our-pasts-1:47",
+            "wells-short-history:120"
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 4,
+          "top": [
+            "vanloon-story-of-mankind:70",
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:66",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:69"
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": 1,
+          "top": [
+            "wells-short-history:96",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:50",
+            "vanloon-story-of-mankind:48",
+            "vanloon-story-of-mankind:52"
+          ]
+        },
+        {
+          "id": "q18",
+          "rank": 1,
+          "top": [
+            "wells-short-history:220",
+            "wells-short-history:222",
+            "wells-short-history:228",
+            "wells-short-history:221",
+            "wells-short-history:229"
+          ]
+        },
+        {
+          "id": "q19",
+          "rank": 1,
+          "top": [
+            "wells-short-history:194",
+            "wells-short-history:270",
+            "vanloon-story-of-mankind:277",
+            "wells-short-history:198",
+            "wells-short-history:196"
+          ]
+        },
+        {
+          "id": "q20",
+          "rank": null,
+          "top": [
+            "vanloon-story-of-mankind:328",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:332",
+            "vanloon-story-of-mankind:329",
+            "wells-short-history:277"
+          ]
+        },
+        {
+          "id": "q21",
+          "rank": 1,
+          "top": [
+            "wells-short-history:61",
+            "wells-short-history:63",
+            "vanloon-story-of-mankind:54",
+            "wells-short-history:81",
+            "vanloon-story-of-mankind:81"
+          ]
+        },
+        {
+          "id": "q22",
+          "rank": 2,
+          "top": [
+            "vanloon-story-of-mankind:12",
+            "vanloon-story-of-mankind:11",
+            "vanloon-story-of-mankind:9",
+            "vanloon-story-of-mankind:353",
+            "wells-short-history:46"
+          ]
+        },
+        {
+          "id": "q23",
+          "rank": null,
+          "top": [
+            "wells-short-history:56",
+            "wells-short-history:57",
+            "wells-short-history:69",
+            "wells-short-history:62",
+            "wells-short-history:49"
+          ]
+        },
+        {
+          "id": "q24",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:96",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:40",
+            "vanloon-story-of-mankind:50"
+          ]
+        },
+        {
+          "id": "q25",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:135",
+            "vanloon-story-of-mankind:210",
+            "wells-short-history:91",
+            "vanloon-story-of-mankind:174",
+            "vanloon-story-of-mankind:173"
+          ]
+        },
+        {
+          "id": "q26",
+          "rank": 2,
+          "top": [
+            "wells-short-history:233",
+            "vanloon-story-of-mankind:169",
+            "wells-short-history:109",
+            "wells-short-history:227",
+            "vanloon-story-of-mankind:235"
+          ]
+        },
+        {
+          "id": "q27",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:65",
+            "vanloon-story-of-mankind:100",
+            "vanloon-story-of-mankind:67",
+            "wells-short-history:131",
+            "wells-short-history:194"
+          ]
+        },
+        {
+          "id": "q28",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:268",
+            "wells-short-history:264",
+            "vanloon-story-of-mankind:265",
+            "ncert-our-pasts-1:4",
+            "vanloon-story-of-mankind:180"
+          ]
+        },
+        {
+          "id": "q29",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:325",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:326",
+            "vanloon-story-of-mankind:333",
+            "vanloon-story-of-mankind:329"
+          ]
+        },
+        {
+          "id": "q30",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:26",
+            "wells-short-history:55",
+            "vanloon-story-of-mankind:47",
+            "wells-short-history:56",
+            "vanloon-story-of-mankind:12"
+          ]
+        }
+      ]
+    },
+    "Vector only": {
+      "recall@1": 0.7,
+      "recall@5": 0.9666666666666667,
+      "mrr": 0.8194444444444444,
+      "hits": 29,
+      "n": 30,
+      "by_book": {
+        "ncert-our-pasts-1": 1.0,
+        "vanloon-story-of-mankind": 1.0,
+        "wells-short-history": 0.8571428571428571
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:11",
+            "ncert-our-pasts-1:18",
+            "ncert-our-pasts-1:10",
+            "ncert-our-pasts-1:0"
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:20",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:17",
+            "ncert-our-pasts-1:19"
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:19",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:20"
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 3,
+          "top": [
+            "ncert-our-pasts-1:27",
+            "ncert-our-pasts-1:28",
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:10"
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:33",
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:34"
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:38",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:35",
+            "ncert-our-pasts-1:42",
+            "vanloon-story-of-mankind:185"
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:37",
+            "ncert-our-pasts-1:36",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:39",
+            "wells-short-history:94"
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:46",
+            "ncert-our-pasts-1:45",
+            "wells-short-history:117",
+            "ncert-our-pasts-1:47",
+            "ncert-our-pasts-1:35"
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:44",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:31"
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:58",
+            "ncert-our-pasts-1:59",
+            "ncert-our-pasts-1:64",
+            "ncert-our-pasts-1:60",
+            "ncert-our-pasts-1:65"
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:65",
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:50"
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:71",
+            "wells-short-history:0",
+            "ncert-our-pasts-1:37",
+            "ncert-our-pasts-1:25",
+            "ncert-our-pasts-1:38"
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:68",
+            "ncert-our-pasts-1:69",
+            "ncert-our-pasts-1:72",
+            "ncert-our-pasts-1:55",
+            "ncert-our-pasts-1:71"
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:41",
+            "ncert-our-pasts-1:1",
+            "wells-short-history:185",
+            "wells-short-history:229",
+            "ncert-our-pasts-1:72"
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:46",
+            "wells-short-history:117",
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:47",
+            "wells-short-history:118"
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 2,
+          "top": [
+            "vanloon-story-of-mankind:65",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:66",
+            "wells-short-history:127"
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": 2,
+          "top": [
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:96",
+            "vanloon-story-of-mankind:49",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:50"
+          ]
+        },
+        {
+          "id": "q18",
+          "rank": 1,
+          "top": [
+            "wells-short-history:220",
+            "wells-short-history:222",
+            "vanloon-story-of-mankind:238",
+            "wells-short-history:221",
+            "wells-short-history:229"
+          ]
+        },
+        {
+          "id": "q19",
+          "rank": 4,
+          "top": [
+            "vanloon-story-of-mankind:102",
+            "vanloon-story-of-mankind:103",
+            "wells-short-history:199",
+            "wells-short-history:194",
+            "wells-short-history:198"
+          ]
+        },
+        {
+          "id": "q20",
+          "rank": null,
+          "top": [
+            "vanloon-story-of-mankind:328",
+            "vanloon-story-of-mankind:326",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:329",
+            "vanloon-story-of-mankind:325"
+          ]
+        },
+        {
+          "id": "q21",
+          "rank": 1,
+          "top": [
+            "wells-short-history:61",
+            "wells-short-history:60",
+            "vanloon-story-of-mankind:23",
+            "vanloon-story-of-mankind:22",
+            "vanloon-story-of-mankind:38"
+          ]
+        },
+        {
+          "id": "q22",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:11",
+            "vanloon-story-of-mankind:12",
+            "vanloon-story-of-mankind:21",
+            "vanloon-story-of-mankind:13",
+            "vanloon-story-of-mankind:17"
+          ]
+        },
+        {
+          "id": "q23",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:17",
+            "wells-short-history:57",
+            "wells-short-history:56",
+            "vanloon-story-of-mankind:18",
+            "vanloon-story-of-mankind:11"
+          ]
+        },
+        {
+          "id": "q24",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:96",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:50",
+            "vanloon-story-of-mankind:49"
+          ]
+        },
+        {
+          "id": "q25",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:135",
+            "vanloon-story-of-mankind:136",
+            "vanloon-story-of-mankind:229",
+            "vanloon-story-of-mankind:218",
+            "vanloon-story-of-mankind:210"
+          ]
+        },
+        {
+          "id": "q26",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:169",
+            "wells-short-history:233",
+            "wells-short-history:227",
+            "vanloon-story-of-mankind:197",
+            "wells-short-history:253"
+          ]
+        },
+        {
+          "id": "q27",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:65",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:66",
+            "wells-short-history:127"
+          ]
+        },
+        {
+          "id": "q28",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:268",
+            "wells-short-history:264",
+            "vanloon-story-of-mankind:269",
+            "vanloon-story-of-mankind:266",
+            "vanloon-story-of-mankind:271"
+          ]
+        },
+        {
+          "id": "q29",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:325",
+            "vanloon-story-of-mankind:326",
+            "vanloon-story-of-mankind:327",
+            "wells-short-history:109",
+            "vanloon-story-of-mankind:332"
+          ]
+        },
+        {
+          "id": "q30",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:26",
+            "vanloon-story-of-mankind:13",
+            "wells-short-history:55",
+            "vanloon-story-of-mankind:12",
+            "vanloon-story-of-mankind:11"
+          ]
+        }
+      ]
+    },
+    "Hybrid (RRF)": {
+      "recall@1": 0.8333333333333334,
+      "recall@5": 0.9333333333333333,
+      "mrr": 0.8833333333333333,
+      "hits": 28,
+      "n": 30,
+      "by_book": {
+        "ncert-our-pasts-1": 1.0,
+        "vanloon-story-of-mankind": 0.8888888888888888,
+        "wells-short-history": 0.8571428571428571
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:11",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:0",
+            "ncert-our-pasts-1:18"
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:20",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:17",
+            "ncert-our-pasts-1:45"
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:19",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:20"
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:27",
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:28",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:25"
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:33",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:34",
+            "ncert-our-pasts-1:38"
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:38",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:36",
+            "ncert-our-pasts-1:43"
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:37",
+            "ncert-our-pasts-1:36",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:35",
+            "ncert-our-pasts-1:53"
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:46",
+            "ncert-our-pasts-1:47",
+            "ncert-our-pasts-1:43",
+            "wells-short-history:117"
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:44",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:68"
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:58",
+            "ncert-our-pasts-1:59",
+            "ncert-our-pasts-1:64",
+            "ncert-our-pasts-1:60",
+            "ncert-our-pasts-1:65"
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:65",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:50",
+            "ncert-our-pasts-1:46"
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:71",
+            "wells-short-history:0",
+            "vanloon-story-of-mankind:186",
+            "ncert-our-pasts-1:63",
+            "vanloon-story-of-mankind:185"
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:68",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:72",
+            "ncert-our-pasts-1:69",
+            "ncert-our-pasts-1:51"
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:41",
+            "ncert-our-pasts-1:1",
+            "wells-short-history:229",
+            "ncert-our-pasts-1:63",
+            "ncert-our-pasts-1:40"
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "top": [
+            "wells-short-history:117",
+            "ncert-our-pasts-1:45",
+            "wells-short-history:118",
+            "ncert-our-pasts-1:47",
+            "ncert-our-pasts-1:46"
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 2,
+          "top": [
+            "vanloon-story-of-mankind:67",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:65",
+            "vanloon-story-of-mankind:66",
+            "vanloon-story-of-mankind:70"
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": 1,
+          "top": [
+            "wells-short-history:96",
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:50",
+            "vanloon-story-of-mankind:52"
+          ]
+        },
+        {
+          "id": "q18",
+          "rank": 1,
+          "top": [
+            "wells-short-history:220",
+            "wells-short-history:222",
+            "wells-short-history:221",
+            "wells-short-history:229",
+            "wells-short-history:228"
+          ]
+        },
+        {
+          "id": "q19",
+          "rank": 1,
+          "top": [
+            "wells-short-history:194",
+            "wells-short-history:198",
+            "wells-short-history:199",
+            "vanloon-story-of-mankind:102",
+            "wells-short-history:195"
+          ]
+        },
+        {
+          "id": "q20",
+          "rank": null,
+          "top": [
+            "vanloon-story-of-mankind:328",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:326",
+            "vanloon-story-of-mankind:329",
+            "wells-short-history:277"
+          ]
+        },
+        {
+          "id": "q21",
+          "rank": 1,
+          "top": [
+            "wells-short-history:61",
+            "wells-short-history:60",
+            "wells-short-history:81",
+            "vanloon-story-of-mankind:23",
+            "vanloon-story-of-mankind:54"
+          ]
+        },
+        {
+          "id": "q22",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:11",
+            "vanloon-story-of-mankind:12",
+            "vanloon-story-of-mankind:17",
+            "ncert-our-pasts-1:17",
+            "ncert-our-pasts-1:2"
+          ]
+        },
+        {
+          "id": "q23",
+          "rank": null,
+          "top": [
+            "wells-short-history:56",
+            "wells-short-history:57",
+            "vanloon-story-of-mankind:18",
+            "wells-short-history:69",
+            "wells-short-history:66"
+          ]
+        },
+        {
+          "id": "q24",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:96",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:50",
+            "vanloon-story-of-mankind:51"
+          ]
+        },
+        {
+          "id": "q25",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:135",
+            "vanloon-story-of-mankind:210",
+            "vanloon-story-of-mankind:136",
+            "vanloon-story-of-mankind:174",
+            "vanloon-story-of-mankind:293"
+          ]
+        },
+        {
+          "id": "q26",
+          "rank": 2,
+          "top": [
+            "wells-short-history:233",
+            "vanloon-story-of-mankind:169",
+            "wells-short-history:227",
+            "wells-short-history:109",
+            "wells-short-history:253"
+          ]
+        },
+        {
+          "id": "q27",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:65",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:66",
+            "vanloon-story-of-mankind:69"
+          ]
+        },
+        {
+          "id": "q28",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:268",
+            "wells-short-history:264",
+            "vanloon-story-of-mankind:265",
+            "vanloon-story-of-mankind:269",
+            "vanloon-story-of-mankind:322"
+          ]
+        },
+        {
+          "id": "q29",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:325",
+            "vanloon-story-of-mankind:326",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:329",
+            "wells-short-history:107"
+          ]
+        },
+        {
+          "id": "q30",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:26",
+            "wells-short-history:55",
+            "vanloon-story-of-mankind:12",
+            "wells-short-history:56",
+            "vanloon-story-of-mankind:10"
+          ]
+        }
+      ]
+    },
+    "Hybrid + MMR": {
+      "recall@1": 0.8333333333333334,
+      "recall@5": 0.9333333333333333,
+      "mrr": 0.8777777777777778,
+      "hits": 28,
+      "n": 30,
+      "by_book": {
+        "ncert-our-pasts-1": 1.0,
+        "vanloon-story-of-mankind": 0.8888888888888888,
+        "wells-short-history": 0.8571428571428571
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:11",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:0",
+            "ncert-our-pasts-1:18"
+          ]
+        },
+        {
+          "id": "q02",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:20",
+            "ncert-our-pasts-1:17",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:45"
+          ]
+        },
+        {
+          "id": "q03",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:15",
+            "ncert-our-pasts-1:19",
+            "ncert-our-pasts-1:21",
+            "ncert-our-pasts-1:16",
+            "ncert-our-pasts-1:20"
+          ]
+        },
+        {
+          "id": "q04",
+          "rank": 2,
+          "top": [
+            "ncert-our-pasts-1:27",
+            "ncert-our-pasts-1:26",
+            "ncert-our-pasts-1:28",
+            "ncert-our-pasts-1:12",
+            "ncert-our-pasts-1:25"
+          ]
+        },
+        {
+          "id": "q05",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:32",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:33",
+            "ncert-our-pasts-1:34",
+            "ncert-our-pasts-1:38"
+          ]
+        },
+        {
+          "id": "q06",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:38",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:39",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:36"
+          ]
+        },
+        {
+          "id": "q07",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:37",
+            "ncert-our-pasts-1:42",
+            "ncert-our-pasts-1:36",
+            "ncert-our-pasts-1:53",
+            "ncert-our-pasts-1:35"
+          ]
+        },
+        {
+          "id": "q08",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:46",
+            "wells-short-history:117",
+            "ncert-our-pasts-1:47",
+            "ncert-our-pasts-1:43"
+          ]
+        },
+        {
+          "id": "q09",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:45",
+            "ncert-our-pasts-1:44",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:68",
+            "ncert-our-pasts-1:32"
+          ]
+        },
+        {
+          "id": "q10",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:58",
+            "ncert-our-pasts-1:65",
+            "ncert-our-pasts-1:64",
+            "ncert-our-pasts-1:59",
+            "ncert-our-pasts-1:60"
+          ]
+        },
+        {
+          "id": "q11",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:65",
+            "ncert-our-pasts-1:43",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:50",
+            "ncert-our-pasts-1:46"
+          ]
+        },
+        {
+          "id": "q12",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:71",
+            "wells-short-history:0",
+            "vanloon-story-of-mankind:186",
+            "ncert-our-pasts-1:63",
+            "vanloon-story-of-mankind:308"
+          ]
+        },
+        {
+          "id": "q13",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:68",
+            "ncert-our-pasts-1:71",
+            "ncert-our-pasts-1:72",
+            "ncert-our-pasts-1:69",
+            "ncert-our-pasts-1:51"
+          ]
+        },
+        {
+          "id": "q14",
+          "rank": 1,
+          "top": [
+            "ncert-our-pasts-1:41",
+            "ncert-our-pasts-1:1",
+            "wells-short-history:229",
+            "ncert-our-pasts-1:63",
+            "wells-short-history:117"
+          ]
+        },
+        {
+          "id": "q15",
+          "rank": 1,
+          "top": [
+            "wells-short-history:117",
+            "ncert-our-pasts-1:45",
+            "wells-short-history:118",
+            "ncert-our-pasts-1:47",
+            "wells-short-history:123"
+          ]
+        },
+        {
+          "id": "q16",
+          "rank": 3,
+          "top": [
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:65",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:66",
+            "vanloon-story-of-mankind:70"
+          ]
+        },
+        {
+          "id": "q17",
+          "rank": 1,
+          "top": [
+            "wells-short-history:96",
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:52",
+            "vanloon-story-of-mankind:50"
+          ]
+        },
+        {
+          "id": "q18",
+          "rank": 1,
+          "top": [
+            "wells-short-history:220",
+            "wells-short-history:229",
+            "wells-short-history:222",
+            "wells-short-history:228",
+            "vanloon-story-of-mankind:238"
+          ]
+        },
+        {
+          "id": "q19",
+          "rank": 1,
+          "top": [
+            "wells-short-history:194",
+            "wells-short-history:198",
+            "wells-short-history:199",
+            "wells-short-history:236",
+            "vanloon-story-of-mankind:102"
+          ]
+        },
+        {
+          "id": "q20",
+          "rank": null,
+          "top": [
+            "vanloon-story-of-mankind:328",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:332",
+            "wells-short-history:277",
+            "vanloon-story-of-mankind:329"
+          ]
+        },
+        {
+          "id": "q21",
+          "rank": 1,
+          "top": [
+            "wells-short-history:61",
+            "wells-short-history:81",
+            "vanloon-story-of-mankind:54",
+            "wells-short-history:60",
+            "wells-short-history:64"
+          ]
+        },
+        {
+          "id": "q22",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:11",
+            "vanloon-story-of-mankind:12",
+            "vanloon-story-of-mankind:17",
+            "ncert-our-pasts-1:17",
+            "ncert-our-pasts-1:2"
+          ]
+        },
+        {
+          "id": "q23",
+          "rank": null,
+          "top": [
+            "wells-short-history:56",
+            "wells-short-history:57",
+            "vanloon-story-of-mankind:18",
+            "wells-short-history:69",
+            "wells-short-history:66"
+          ]
+        },
+        {
+          "id": "q24",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:48",
+            "wells-short-history:96",
+            "vanloon-story-of-mankind:40",
+            "wells-short-history:97",
+            "vanloon-story-of-mankind:51"
+          ]
+        },
+        {
+          "id": "q25",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:135",
+            "vanloon-story-of-mankind:210",
+            "vanloon-story-of-mankind:136",
+            "vanloon-story-of-mankind:174",
+            "vanloon-story-of-mankind:293"
+          ]
+        },
+        {
+          "id": "q26",
+          "rank": 2,
+          "top": [
+            "wells-short-history:233",
+            "vanloon-story-of-mankind:169",
+            "wells-short-history:227",
+            "wells-short-history:109",
+            "wells-short-history:253"
+          ]
+        },
+        {
+          "id": "q27",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:65",
+            "vanloon-story-of-mankind:67",
+            "vanloon-story-of-mankind:100",
+            "wells-short-history:131",
+            "vanloon-story-of-mankind:69"
+          ]
+        },
+        {
+          "id": "q28",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:268",
+            "wells-short-history:264",
+            "vanloon-story-of-mankind:265",
+            "vanloon-story-of-mankind:269",
+            "vanloon-story-of-mankind:322"
+          ]
+        },
+        {
+          "id": "q29",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:325",
+            "vanloon-story-of-mankind:327",
+            "vanloon-story-of-mankind:326",
+            "wells-short-history:107",
+            "vanloon-story-of-mankind:329"
+          ]
+        },
+        {
+          "id": "q30",
+          "rank": 1,
+          "top": [
+            "vanloon-story-of-mankind:26",
+            "wells-short-history:55",
+            "vanloon-story-of-mankind:12",
+            "wells-short-history:56",
+            "vanloon-story-of-mankind:60"
+          ]
+        }
+      ]
+    }
+  }
+}

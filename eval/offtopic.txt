@@ -1,0 +1,12 @@
+# Topics the library (NCERT Class 6 ancient India, Wells 1922, van Loon 1921) can't cover.
+# Used by `python -m shorts.eval --guard` to check the weak-retrieval threshold.
+Cuban Missile Crisis
+The Apollo 11 moon landing
+Fall of the Berlin Wall
+Invention of the iPhone
+Partition of India in 1947
+D-Day landings in Normandy
+The Chernobyl nuclear disaster
+History of the internet
+Nelson Mandela and the end of apartheid
+The launch of Sputnik and the space race

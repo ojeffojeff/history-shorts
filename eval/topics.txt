@@ -1,0 +1,9 @@
+# Topics the library covers; used by `python -m shorts.eval --faithfulness`
+Ashoka and the Kalinga war
+The first cities of Harappa and Mohenjodaro
+Hannibal crosses the Alps
+The storming of the Bastille
+How the Phoenicians gave us the alphabet
+King John and the Magna Carta
+Gutenberg and the printing press
+Samudragupta and the Gupta empire
