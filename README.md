@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/c48bd447-e15d-469a-b06e-f4b033223a23
+
 # history-shorts
 
 You give it a history topic, it makes a ~60 second vertical video (1080x1920) about it, and the
@@ -17,7 +21,8 @@ python -m shorts "Ashoka and the Kalinga war"
 # makes output/ashoka-and-the-kalinga-war.mp4 + .description.txt + .sources.json
 ```
 
-Demo video: _(link to be added)_
+Demo video: https://github.com/user-attachments/assets/c48bd447-e15d-469a-b06e-f4b033223a23
+
 
 Originally submitted for a 2024–25 college LLM course via a classmate's GitHub account; rebuilt here.
 
