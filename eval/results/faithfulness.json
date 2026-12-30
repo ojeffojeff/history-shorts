@@ -1,0 +1,541 @@
+{
+  "topics": 8,
+  "sentences": 57,
+  "supported": 0.9824561403508771,
+  "partial": 0.0,
+  "unsupported": 0.017543859649122806,
+  "with_citation": 0.9298245614035088,
+  "dropped_uncited": 2,
+  "judge_model": "gemini-3.1-flash-lite",
+  "writer_model": "gemini-3.1-flash-lite",
+  "rows": [
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "Can a single war change the course of an empire?",
+      "citations": [],
+      "verdict": "supported",
+      "reason": "The sentence is a rhetorical question and does not make a factual claim, therefore it is considered supported."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "Ashoka was a powerful Mauryan ruler who invaded Kalinga to expand his territory.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 identifies Ashoka as a Mauryan ruler and states he fought a war to conquer Kalinga. Passage 2 confirms he was a monarch who invaded Kalinga to complete the conquest of the Indian peninsula."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "After witnessing the massive death and suffering caused by the conflict, he was filled with sorrow.",
+      "citations": [
+        1,
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that Ashoka was 'horrified' by the 'violence and bloodshed' of the Kalinga war and that it 'filled me with sorrow'."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "He became the only conqueror in history to renounce war after a victory.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Both passages explicitly state that Ashoka is the only king or conqueror in history to renounce war after winning a war."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "Ashoka turned to the peaceful teachings of Buddhism and began spreading his message of dhamma through inscriptions on rocks and pillars.",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passages confirm that Ashoka adopted the peaceful teachings of Buddhism (Passage 2) and spread his message of dhamma through inscriptions on rocks and pillars (Passage 1 and Passage 3)."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "He focused on compassion, respect for all religions, and the welfare of his subjects.",
+      "citations": [
+        3,
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passages explicitly state Ashoka's focus on compassion (treating creatures with compassion), respect for other religions (praising one's own while criticizing others is wrong), and the welfare of his subjects (building roads, wells, rest houses, and providing medical treatment)."
+    },
+    {
+      "topic": "Ashoka and the Kalinga war",
+      "sentence": "True strength is found in winning people over through kindness rather than force.",
+      "citations": [
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states, 'I believe that winning people over through dhamma is much better than conquering them through force,' which directly supports the sentence's claim that true strength is found in kindness rather than force."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "Did you know that some of the earliest cities in the subcontinent were built about 4700 years ago?",
+      "citations": [
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states, 'These cities developed about 4700 years ago' in the context of the earliest cities in the subcontinent."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "These Harappan cities were often divided into a higher, smaller citadel and a larger, lower town.",
+      "citations": [
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that many of these cities were divided into two parts, with the western part being smaller and higher (the citadel) and the eastern part being larger and lower (the lower town)."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "They featured sophisticated planning, including houses with separate bathing areas, covered drains, and wells.",
+      "citations": [
+        3,
+        5
+      ],
+      "verdict": "supported",
+      "reason": "The passages explicitly confirm that houses had separate bathing areas and wells, and that cities had covered drains, all of which were part of a planned construction process."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "Craftspeople created tools, ornaments, and vessels from copper, bronze, gold, and silver.",
+      "citations": [
+        5
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that copper and bronze were used to make tools, ornaments, and vessels, and that gold and silver were used to make ornaments and vessels."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "Archaeologists also discovered unique stone weights and seals with an undeciphered script.",
+      "citations": [
+        3,
+        5
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 confirms archaeologists found stone weights and seals, and Passage 2 confirms the seals contain a script that scholars have not been able to decipher."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "Around 3900 years ago, these cities began to decline as people abandoned sites and moved to smaller settlements.",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that around 3900 years ago, sites were abandoned and people moved into newer, smaller settlements."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "While the exact causes remain uncertain, changes in climate, resources, or leadership likely played a role.",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the causes for the decline are uncertain, and it lists environmental factors (rivers drying up, deforestation, floods) and mentions that 'it appears as if the rulers lost control,' which supports the claim regarding leadership."
+    },
+    {
+      "topic": "The first cities of Harappa and Mohenjodaro",
+      "sentence": "Old buildings often hold stories of the past that remain long after their inhabitants have moved on.",
+      "citations": [
+        4
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states 'Very often, old buildings have a story to tell' and provides examples of people admiring the architecture and history of old, dilapidated buildings, which supports the idea that they hold stories of the past."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "How did a general lead an army across the Alps with thirty-seven fighting elephants?",
+      "citations": [],
+      "verdict": "unsupported",
+      "reason": "No source passages were provided to verify the factual claims regarding the general, the army, or the number of elephants."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "In 218 B.C., Hannibal marched his forces from Spain over the Alps into Italy.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that in 218 B.C., Hannibal 'marched his army from Spain over the Alps into Italy'."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "He guided fifty thousand soldiers and nine thousand horsemen through mountain passes covered in snow and ice.",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that Hannibal guided fifty thousand soldiers and nine thousand horsemen across the mountain passes of the Alps, which were covered in snow and ice."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "Hannibal raised the Gauls against Rome and spent fifteen years fighting in Italy.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that Hannibal 'raised the Gauls against the Romans' and 'carried on the Second Punic War in Italy itself for fifteen years'."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "He inflicted heavy defeats on Roman armies at Lake Trasimere and Cannae.",
+      "citations": [
+        1,
+        4
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that Hannibal 'inflicted tremendous defeats upon the Romans at Lake Trasimere and at Cannæ'."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "However, he could not capture Rome and eventually faced defeat at the battle of Zama.",
+      "citations": [
+        1,
+        3
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that Hannibal 'could never capture Rome' and that he 'experienced his first defeat... at the battle of Zama'."
+    },
+    {
+      "topic": "Hannibal crosses the Alps",
+      "sentence": "After fleeing to Asia, Hannibal took poison to avoid capture by his enemies.",
+      "citations": [
+        1,
+        3
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that Hannibal fled to Asia and took poison to avoid capture by his enemies. Passage 2 confirms he went to Asia Minor and took poison to kill himself."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "Why did the people of Paris storm the Bastille?",
+      "citations": [],
+      "verdict": "supported",
+      "reason": "The sentence is a rhetorical question and does not make a factual claim that requires verification against source passages."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "When the king dismissed his minister and called for loyal troops, the people revolted.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 confirms Necker was dismissed and loyal troops were called, leading to the people storming the Bastille. Passage 2 confirms the king prepared for a struggle by bringing up troops, whereupon Paris and France revolted."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "They attacked the Bastille, a fortress that served as a city lock-up for criminals.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that the Bastille was used as the city lock-up for pickpockets and second-story men, which supports the claim that it served as a city lock-up for criminals."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "This prison was considered a hated symbol of autocratic power.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly describes the Bastille as a 'much-hated symbol of Autocratic Power'."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "While the city was in chaos, the king spent his day hunting and felt pleased with his catch.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the king was hunting on the day of the fall of the Bastille, that he shot several deer, and that he felt very much pleased, while the city was in a state of chaos due to the storming of the prison."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "The fall of this prison triggered a rapid collapse of the ancient aristocratic order across France.",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the storming of the Bastille was followed by an insurrection that spread rapidly, leading to the collapse of the aristocratic order within a month."
+    },
+    {
+      "topic": "The storming of the Bastille",
+      "sentence": "It was a dramatic end to a system built on long-standing inequality.",
+      "citations": [
+        5
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the French monarchy 'flourished on a basis of injustice' and 'led to its dramatic collapse,' while detailing the systemic inequality regarding taxation and the treatment of the common people."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "Did you know that the alphabet we use today is a gift from the ancient Phoenicians?",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the Phoenicians 'gave us our alphabet' and explains that our current writing system is of Phoenician origin."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "These practical businessmen lived along the Mediterranean and sought speed in their writing system.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly identifies the Phoenicians as living along the Mediterranean, describes them as 'practical business men,' and states they invented their alphabet because they regarded the older systems as a 'clumsy waste of time' and sought the 'advantage of speed'."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "They simplified Sumerian wedge-shaped figures and borrowed Egyptian pictures to create a handy system of twenty-two letters.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the Phoenicians 'borrowed a few pictures from the Egyptians' and 'simplified a number of the wedge-shaped figures of the Sumerians' to create a 'handy alphabet of twenty-two letters'."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "This alphabet traveled across the Aegean Sea to Greece, where more letters were added.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the alphabet traveled across the Aegean Sea to Greece and that the Greeks added a few letters of their own."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "The Greeks then carried this improved system to Italy.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states: 'The Greeks added a few letters of their own and carried the improved system to Italy.'"
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "Romans later modified these characters and taught them to the people of western Europe.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the Romans modified the figures and taught them to the people of western Europe (referred to as 'wild barbarians')."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "We still use these Phoenician-origin characters to write today.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the book is written in characters of Phoenician origin, which were passed down through the Greeks and Romans to our ancestors."
+    },
+    {
+      "topic": "How the Phoenicians gave us the alphabet",
+      "sentence": "Civilization is built upon the foundations of those who came before us.",
+      "citations": [
+        5
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the Egyptian-Mesopotamian-Greek civilization serves as the foundation upon which our modern society is based, which directly supports the claim that civilization is built upon the foundations of those who came before."
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "Did you know that the Magna Carta was originally a medieval document that offered little to the common person?",
+      "citations": [],
+      "verdict": "supported",
+      "reason": "The sentence is a rhetorical question used for scene-setting, which is considered supported under the provided instructions."
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "King John was known as a bad administrator who abused his royal power.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that John was a 'bad administrator' and that he 'continued to abuse his royal power'."
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "Disgruntled vassals eventually made him a prisoner and forced him to sign the Big Charter at Runnymede.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that disgruntled vassals made John a prisoner and forced him to sign the Big Charter (Magna Carta) at Runnymede."
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "This document re-stated the ancient duties of the king and the privileges of his vassals.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the Magna Carta 're-stated in short and direct sentences the ancient duties of the king and enumerated the privileges of his vassals.'"
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "While it defined royal powers with new precision, it primarily protected the property of the nobility.",
+      "citations": [
+        1,
+        3
+      ],
+      "verdict": "supported",
+      "reason": "The passages confirm that the Magna Carta defined royal powers with more precision than before and focused on the privileges of vassals (the nobility) and their property (woods, cows, and human property), while ignoring the vast majority of the population."
+    },
+    {
+      "topic": "King John and the Magna Carta",
+      "sentence": "Though John broke his promises, the charter remained a vital step in limiting royal authority.",
+      "citations": [
+        3
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that John 'solemnly had promised to obey the great charter and then had broken every one of its many stipulations.' While the passage does not explicitly use the phrase 'vital step in limiting royal authority,' it describes the charter as a document intended to protect against 'royal tyranny' and notes that subsequent kings were forced to recognize it, which directly implies its role in limiting royal power."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "Did you know that the invention of the printing press changed the world from a place of limited learning into a global audience of readers?",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 states that the printing press ended the monopoly of learning by a privileged few and made the world an 'eager audience,' while Passage 2 explicitly states that the European world became a 'world of readers' to an extent never seen before due to the printing press."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "In Germany, Johann Gutenberg perfected a system using individual lead letters to form words and pages.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that in Mainz, Germany, Johann Gutenberg perfected a system by which individual letters of soft lead could be placed to form words and whole pages."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "The availability of cheap paper made this invention a practical business proposition.",
+      "citations": [
+        3
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that not until the end of the fourteenth century was paper 'abundant and cheap enough for the printing of books to be a practicable business proposition.'"
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "As printing spread, books were no longer a monopoly of the privileged few.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that 'The day when learning had been a monopoly of a privileged few came to an end' as a result of the spread of printing and the availability of cheap editions."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "The mass production of Bibles and other texts allowed ordinary people to read and question established authorities.",
+      "citations": [
+        2,
+        5
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 states that the increase in Bibles led to 'widespread popular controversies' and the 'irrigation of the general mind with clearer ideas'. Passage 2 explicitly confirms that because the Bible became a household book, people discovered discrepancies between church teachings and the text, which caused them to 'begin to ask questions'."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "This sudden flood of accessible information helped weaken the influence of the church and fueled religious controversies.",
+      "citations": [
+        2,
+        5
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that the 'sudden irrigation of the general mind with... more accessible information occurred just at a time when the church was confused and divided' and that princes sought to 'weaken its hold'. Passage 2 confirms that the accessibility of the Bible caused people to 'ask questions' and doubt the Church's teachings, which fueled religious controversy."
+    },
+    {
+      "topic": "Gutenberg and the printing press",
+      "sentence": "Learning ceased to be a secret and became a shared experience for all.",
+      "citations": [
+        1,
+        3
+      ],
+      "verdict": "supported",
+      "reason": "Passage 1 explicitly states that the day when learning was a monopoly of a privileged few ended and that humanism made all men free and equal before the printed word, while Passage 2 describes the intellectual life becoming a broad flood in which hundreds of thousands of minds participated."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "Did you know that a powerful king of the Gupta dynasty was also a talented musician who played the veena?",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly identifies Samudragupta as a ruler of the Gupta dynasty and states that he is shown on coins playing the veena, confirming he was a musician-king."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "We learn about Samudragupta from a prashasti, a special inscription composed by his court poet, Harishena.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that we know about Samudragupta from an inscription known as a prashasti, which was composed by Harishena, a poet and minister at his court."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "This text praises him as a great warrior covered in battle scars and as a learned poet.",
+      "citations": [
+        1
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly describes Samudragupta as a warrior whose body was covered in the marks of hundreds of scars from various weapons, and also states he was 'learned and the best of poets'."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "The Gupta empire began about 1700 years ago.",
+      "citations": [
+        3,
+        4,
+        5
+      ],
+      "verdict": "supported",
+      "reason": "Both Passage 1 and Passage 2 explicitly state that the Gupta empire/dynasty began about 1700 years ago."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "Samudragupta treated defeated rulers differently depending on their region, either uprooting them or allowing them to continue ruling after surrender.",
+      "citations": [
+        1,
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passages explicitly state that Harishena described Samudragupta's policies towards different rulers, specifically noting that he uprooted the rulers of Aryavarta while allowing the rulers of Dakshinapatha to rule again after they surrendered."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "The dynasty grew in importance through generations, with rulers adopting grand titles like maharajadhiraja.",
+      "citations": [
+        2
+      ],
+      "verdict": "supported",
+      "reason": "The passage explicitly states that the family gradually rose to importance and notes the progression of titles from 'maha-raja' for ancestors to 'maharajadhiraja' for Chandragupta and Samudragupta."
+    },
+    {
+      "topic": "Samudragupta and the Gupta empire",
+      "sentence": "History is often preserved through the stories and records left behind by those who lived long ago.",
+      "citations": [
+        1,
+        6
+      ],
+      "verdict": "supported",
+      "reason": "The passages provide multiple examples of how history is preserved through inscriptions, coins, biographies, and accounts left by those who lived in the past, directly supporting the sentence."
+    }
+  ]
+}

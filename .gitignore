@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated
+cache/
+output/
+data/index/
+
+# Copyrighted / licence-restricted inputs (see README > Data and Credits)
+data/books/ncert/*.pdf
+assets/music/**/*.mp3
+
+# Big media
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.exe
+*.msi
+
+.DS_Store

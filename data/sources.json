@@ -1,0 +1,57 @@
+{
+  "books": [
+    {
+      "id": "ncert-our-pasts-1",
+      "type": "pdf",
+      "title": "Our Pasts – I (Class VI history textbook)",
+      "short": "NCERT, Our Pasts – I",
+      "author": "NCERT",
+      "year": "2006, rationalised 2023-24",
+      "licence": "© NCERT, all rights reserved. Free to download from ncert.nic.in; PDFs are not redistributed in this repo.",
+      "url": "https://ncert.nic.in/textbook.php?fess1=0-10",
+      "dir": "ncert",
+      "files": [
+        {"file": "fess101.pdf", "chapter": "1", "title": "Introduction: What, Where, How and When?"},
+        {"file": "fess102.pdf", "chapter": "2", "title": "From Hunting–Gathering to Growing Food"},
+        {"file": "fess103.pdf", "chapter": "3", "title": "In the Earliest Cities"},
+        {"file": "fess104.pdf", "chapter": "4", "title": "What Books and Burials Tell Us"},
+        {"file": "fess105.pdf", "chapter": "5", "title": "Kingdoms, Kings and an Early Republic"},
+        {"file": "fess106.pdf", "chapter": "6", "title": "New Questions and Ideas"},
+        {"file": "fess107.pdf", "chapter": "7", "title": "From a Kingdom to an Empire"},
+        {"file": "fess108.pdf", "chapter": "8", "title": "Villages, Towns and Trade"},
+        {"file": "fess109.pdf", "chapter": "9", "title": "New Empires and Kingdoms"},
+        {"file": "fess110.pdf", "chapter": "10", "title": "Buildings, Paintings and Books"}
+      ]
+    },
+    {
+      "id": "wells-short-history",
+      "type": "gutenberg",
+      "title": "A Short History of the World",
+      "short": "H. G. Wells, A Short History of the World",
+      "author": "H. G. Wells",
+      "year": "1922",
+      "licence": "Public domain in the USA (Project Gutenberg eBook #35461).",
+      "url": "https://www.gutenberg.org/ebooks/35461",
+      "dir": "gutenberg",
+      "file": "pg35461.txt",
+      "heading_style": "roman",
+      "body_start": "^I\\nTHE WORLD IN SPACE$",
+      "body_end": "^CHRONOLOGICAL TABLE$"
+    },
+    {
+      "id": "vanloon-story-of-mankind",
+      "type": "gutenberg",
+      "title": "The Story of Mankind",
+      "short": "H. W. van Loon, The Story of Mankind",
+      "author": "Hendrik Willem van Loon",
+      "year": "1921",
+      "licence": "Public domain in the USA (Project Gutenberg eBook #754).",
+      "url": "https://www.gutenberg.org/ebooks/754",
+      "dir": "gutenberg",
+      "file": "pg754.txt",
+      "heading_style": "caps",
+      "body_start": "^THE SETTING OF THE STAGE$",
+      "body_end": "^AN ANIMATED CHRONOLOGY"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "threshold": 0.6,
+  "in_corpus": {
+    "n": 30,
+    "passed": 30,
+    "min": 0.6313943266868591,
+    "median": 0.701106607913971
+  },
+  "off_corpus": {
+    "n": 10,
+    "refused": 10,
+    "max": 0.5812651515007019,
+    "median": 0.5633476674556732,
+    "scores": {
+      "Cuban Missile Crisis": 0.5505943298339844,
+      "The Apollo 11 moon landing": 0.5788561105728149,
+      "Fall of the Berlin Wall": 0.5542322397232056,
+      "Invention of the iPhone": 0.562592625617981,
+      "Partition of India in 1947": 0.5812651515007019,
+      "D-Day landings in Normandy": 0.5783012509346008,
+      "The Chernobyl nuclear disaster": 0.5465902090072632,
+      "History of the internet": 0.5805677175521851,
+      "Nelson Mandela and the end of apartheid": 0.5641027092933655,
+      "The launch of Sputnik and the space race": 0.5517230033874512
+    }
+  }
+}
