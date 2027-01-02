@@ -24,7 +24,7 @@ python -m shorts "Ashoka and the Kalinga war"
 Demo video: https://github.com/user-attachments/assets/c48bd447-e15d-469a-b06e-f4b033223a23
 
 
-First built in 2024 for a college LLM course and submitted through a classmate's GitHub account. Updated in 2026.
+First built in 2024 for a college LLM course. Updated in 2026.
 
 ## How it works
 
