@@ -185,9 +185,9 @@ tests/          pytest, uses fake embeddings
 
 ## Changes from the 2024 version
 
-- The old "RAG" was Word2Vec trained on the PDFs, with similarity scores pasted into the prompt,
-  and the video part never actually used the books. Now it's real retrieval with citations and an
-  eval.
+- The 2024 version used one book, NCERT's Class 6 history textbook. It trained Word2Vec on it and
+  pasted word-similarity scores into the chat prompt, but the script step never got any actual
+  passages. Now it searches three books, pulls real passages and cites them.
 - The voice used unofficial TikTok TTS endpoints, now it's the macOS voice (or OpenAI).
 - Images used to be scraped from web search with no idea about rights. Now they're from Wikimedia
   Commons with the licence and author saved.
